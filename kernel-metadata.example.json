@@ -1,0 +1,15 @@
+{
+    "id": "your-username/your-kernel-name",
+    "title": "YOLOv8 Object Detection Training",
+    "code_file": "train.py",
+    "language": "python",
+    "kernel_type": "script",
+    "is_private": true,
+    "enable_gpu": true,
+    "enable_internet": true,
+    "dataset_sources": [
+      "your-username/your-dataset-name"
+    ],
+    "competition_sources": [],
+    "kernel_sources": []
+  }

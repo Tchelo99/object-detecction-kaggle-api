@@ -1,0 +1,59 @@
+# Kaggle API credentials (NEVER commit these!)
+kaggle.json
+
+# Kaggle metadata files (contain personal info)
+kernel-metadata.json
+dataset/dataset-metadata.json
+
+
+# Model outputs
+model/
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+yolo/
+venv/
+.venv/
+.env
+*.egg-info/
+.pytest_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Large data files
+*.h5
+*.hdf5
+*.parquet
+

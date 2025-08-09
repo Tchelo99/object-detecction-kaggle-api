@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Backpack', 'Cellphone', 'Drill', 'Fire extinguisher', 'Survivor']
+
+roboflow:
+  workspace: ftp
+  project: object-detection-2-ekbka
+  version: 9
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ftp/object-detection-2-ekbka/dataset/9

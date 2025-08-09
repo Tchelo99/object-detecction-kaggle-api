@@ -1,0 +1,10 @@
+{
+    "title": "Your Dataset Title",
+    "id": "your-username/your-dataset-name",
+    "subtitle": "Short description of your dataset",
+    "licenses": [
+      {
+        "name": "CC0-1.0"
+      }
+    ]
+  }
